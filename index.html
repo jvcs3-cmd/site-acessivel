@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Site educacional acessível para todas as pessoas com temas, aumento de fonte e suporte completo">
+    <title>EduAcessível - Educação para Todos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=OpenDyslexic:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='90' font-size='90'%3E📚%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+    
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+    
+    <header role="banner">
+    <div class="header-container">
+        <div class="logo-section">
+            <h1>🌟 EduAcessível</h1>
+            <p class="tagline">Aprender é para todos. Aqui é diferente.</p>
+        </div>
+        <div class="accessibility-controls" aria-label="Controles de acessibilidade">
+    <button id="font-increase-btn" class="control-btn" aria-label="Aumentar tamanho da fonte" title="Aumentar tamanho da fonte">
+        <span aria-hidden="true">A+</span>
+    </button>
+    <button id="font-decrease-btn" class="control-btn" aria-label="Diminuir tamanho da fonte" title="Diminuir tamanho da fonte">
+        <span aria-hidden="true">A-</span>
+    </button>
+    <button id="font-reset-btn" class="control-btn" aria-label="Redefinir tamanho da fonte" title="Redefinir tamanho da fonte">
+        <span aria-hidden="true">A</span>
+    </button>
+    <button id="theme-toggle-btn" class="control-btn" aria-label="Alternar tema claro/escuro" title="Alternar tema claro/escuro">
+        <span aria-hidden="true">🌙</span>
+    </button>
+    <button id="contrast-toggle-btn" class="control-btn" aria-label="Alto contraste" title="Alternar alto contraste">
+        <span aria-hidden="true">◐</span>
+    </button>
+
+        <button id="spacing-toggle-btn" class="control-btn" aria-label="Aumentar espaçamento (dislexia)" title="Aumentar espaçamento entre linhas e palavras">
+        <span aria-hidden="true">↕︎</span>
+        </button>
+        <button id="dyslexia-toggle-btn" class="control-btn" aria-label="Modo Dislexia (fonte otimizada)" title="Alternar fonte otimizada para dislexia">
+        <span aria-hidden="true">Δ</span>
+        </button>
+        </div>
+    </div>
+</header>
+
+    
+    <nav role="navigation" aria-label="Navegação principal">
+    <ul class="nav-list">
+        <li><a href="#home" class="nav-link active">Início</a></li>
+        <li><a href="#cursos" class="nav-link">Quero Aprender</a></li>
+        <li><a href="#recursos" class="nav-link">Ferramentas</a></li>
+        <li><a href="#sobre" class="nav-link">Nossa História</a></li>
+        <li><a href="#contato" class="nav-link">Fale com a Gente</a></li>
+    </ul>
+</nav>
+
+<main id="main-content" role="main">
+    <section id="home" class="section hero-section">
+        <div class="section-container">
+            <div class="hero-content">
+                <h2>Bem-vindo à EduAcessível <span aria-hidden="true">🚀</span></h2>
+                <p>Aprender muda tudo. Aqui, você encontra um espaço feito para você, sem enrolação e sem barreiras.</p>
+                <p>Do básico ao avançado, do seu jeito, no seu tempo. Bora aprender junto?</p>
+                <a href="#cursos" class="cta-button">Quero Começar Agora</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section accessibility-features-section">
+        <div class="section-container">
+            <h2>Personalize sua experiência <span aria-hidden="true">🛠️</span></h2>
+            <p class="section-subtitle">Aqui você faz do seu jeito. Teste, brinque, descubra o que funciona melhor para você!</p>
+            <div class="features-grid">
+                <article class="feature-card">
+                    <h3>🔤 Fonte do seu tamanho</h3>
+                    <p>Deixe tudo gigante ou pequenininho. Você decide!</p>
+                </article>
+                <article class="feature-card">
+                    <h3>🌓 Seu tema, seu clima</h3>
+                    <p>Claro, escuro, alto contraste... Troque quando quiser.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>🔊 Leitor de Tela</h3>
+                    <p>Compatível com NVDA, JAWS e navegação só no teclado.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>◐ Contraste Turbinado</h3>
+                    <p>Cores vibrantes para enxergar tudo sem esforço.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>⬅➡ Espaçamento Extra</h3>
+                    <p>Mais espaço entre linhas e palavras para ler sem tropeço.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Δ Modo Dislexia</h3>
+                    <p>Fonte especial para leitura mais fácil e rápida.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>⌨️ Só no Teclado</h3>
+                    <p>Tab, Enter, pronto! Navegue sem mouse, sem stress.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="cursos" class="section courses-section">
+        <div class="section-container">
+            <h2>O que você quer aprender hoje? <span aria-hidden="true">📚</span></h2>
+            <p class="section-subtitle">Cursos feitos para a vida real, com carinho e sem enrolação.</p>
+            <div class="courses-grid">
+                <article class="course-card">
+                        <h3>Introdução à Informática</h3>
+                        <p>Aprenda os conceitos básicos de computadores e internet. Perfeito para iniciantes.</p>
+                        <ul class="course-list">
+                            <li>Partes do computador</li>
+                            <li>Sistema operacional</li>
+                            <li>Internet e navegadores</li>
+                            <li>Segurança na web</li>
+                        </ul>
+                        <button class="course-button" data-curso="informatica" aria-label="Inscrever-se no curso Introdução à Informática">Inscrever-se</button>
+                    </article>
+
+                    <article class="course-card">
+                        <h3>Matemática Fundamental</h3>
+                        <p>Revise os conceitos essenciais de matemática para o dia a dia.</p>
+                        <ul class="course-list">
+                            <li>Operações básicas</li>
+                            <li>Frações e decimais</li>
+                            <li>Percentuais</li>
+                            <li>Aplicações práticas</li>
+                        </ul>
+                        <button class="course-button" data-curso="matematica" aria-label="Inscrever-se no curso Matemática Fundamental">Inscrever-se</button>
+                    </article>
+
+                    <article class="course-card">
+                        <h3>Português e Escrita</h3>
+                        <p>Melhore suas habilidades de leitura e escrita em português.</p>
+                        <ul class="course-list">
+                            <li>Gramática essencial</li>
+                            <li>Ortografia</li>
+                            <li>Redação</li>
+                            <li>Leitura interpretativa</li>
+                        </ul>
+                        <button class="course-button" data-curso="portugues" aria-label="Inscrever-se no curso Português e Escrita">Inscrever-se</button>
+                    </article>
+
+                    <article class="course-card">
+                        <h3>História e Cidadania</h3>
+                        <p>Entenda o passado para construir um futuro melhor.</p>
+                        <ul class="course-list">
+                            <li>História do Brasil</li>
+                            <li>Direitos humanos</li>
+                            <li>Cidadania</li>
+                            <li>Cultura e sociedade</li>
+                        </ul>
+                        <button class="course-button" data-curso="historia" aria-label="Inscrever-se no curso História e Cidadania">Inscrever-se</button>
+                    </article>
+
+                    <article class="course-card">
+                        <h3>Ciências Naturais</h3>
+                        <p>Explore os mistérios da natureza e do corpo humano.</p>
+                        <ul class="course-list">
+                            <li>Biologia humana</li>
+                            <li>Ecologia</li>
+                            <li>Química básica</li>
+                            <li>Saúde e bem-estar</li>
+                        </ul>
+                        <button class="course-button" data-curso="ciencias" aria-label="Inscrever-se no curso Ciências Naturais">Inscrever-se</button>
+                    </article>
+
+                    <article class="course-card">
+                        <h3>Arte e Criatividade</h3>
+                        <p>Desenvolva sua criatividade através de várias formas de arte.</p>
+                        <ul class="course-list">
+                            <li>Desenho básico</li>
+                            <li>Pintura</li>
+                            <li>Música</li>
+                            <li>Expressão artística</li>
+                        </ul>
+                        <button class="course-button" data-curso="arte" aria-label="Inscrever-se no curso Arte e Criatividade">Inscrever-se</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- Modal de inscrição -->
+        <div id="modal-inscricao" class="modal-inscricao" aria-modal="true" role="dialog" tabindex="-1" style="display:none;">
+            <div class="modal-content">
+                <button class="modal-close" aria-label="Fechar" tabindex="0">&times;</button>
+                <div id="modal-detalhes"></div>
+            </div>
+        </div>
+        <!-- Modal de pagamento PIX -->
+        <div id="modal-pix" class="modal-pix" aria-modal="true" role="dialog" tabindex="-1" style="display:none;">
+    <div class="modal-pix-content">
+        <button class="modal-pix-close" aria-label="Fechar" tabindex="0">&times;</button>
+        <div id="modal-pix-detalhes"></div>
+    </div>
+</div>
+
+    <section id="recursos" class="section resources-section">
+        <div class="section-container">
+            <h2>Ferramentas que ajudam de verdade <span aria-hidden="true">💡</span></h2>
+            <p class="section-subtitle">Tudo para facilitar seu caminho. Use, compartilhe, aproveite!</p>
+            <div class="resources-list">
+                <article class="resource-item">
+                    <h3>📖 Livros Digitais</h3>
+                    <p>Biblioteca recheada de livros acessíveis. Leitura fácil, para todos os gostos.</p>
+                </article>
+                <article class="resource-item">
+                    <h3>🎥 Vídeos com Acessibilidade</h3>
+                    <p>Vídeos com legendas, Libras e descrição de áudio. Ninguém fica de fora.</p>
+                </article>
+                <article class="resource-item">
+                    <h3>📝 Exercícios Interativos</h3>
+                    <p>Pratique, erre, acerte, aprenda. Feedback na hora!</p>
+                </article>
+                <article class="resource-item">
+                    <h3>💬 Comunidade</h3>
+                    <p>Converse, troque ideia, faça amigos. Aqui todo mundo aprende junto.</p>
+                </article>
+                <article class="resource-item">
+                    <h3>🎯 Planos de Estudo</h3>
+                    <p>Roteiros personalizados para você chegar onde quiser.</p>
+                </article>
+                <article class="resource-item">
+                    <h3>📊 Progresso e Certificados</h3>
+                    <p>Acompanhe sua evolução e conquiste certificados de verdade.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="section about-section">
+        <div class="section-container">
+            <h2>Nossa História <span aria-hidden="true">🌟</span></h2>
+            <div class="about-content">
+                <p>
+                    A EduAcessível nasceu para quebrar barreiras. Aqui, a diferença é celebrada e todo mundo tem vez.
+                </p>
+                <p>
+                    Acreditamos que aprender é um direito, não um privilégio. Por isso, criamos um espaço onde cada detalhe foi pensado para ser fácil, gostoso e acessível de verdade.
+                </p>
+                <ul class="about-list">
+                    <li><strong>🎯 Acessibilidade Real:</strong> Não é só cumprir regra, é fazer funcionar pra valer.</li>
+                    <li><strong>❤️ Inclusão de Verdade:</strong> Aqui ninguém é exceção, todo mundo é protagonista.</li>
+                    <li><strong>📚 Conteúdo de Qualidade:</strong> Direto ao ponto, sem enrolação e com muito carinho.</li>
+                    <li><strong>🚀 Tecnologia para Pessoas:</strong> O melhor da tecnologia para facilitar sua vida.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section contact-section">
+        <div class="section-container">
+            <h2>Fale com a Gente <span aria-hidden="true">💬</span></h2>
+            <p class="section-subtitle">Dúvidas, sugestões ou só um oi? Manda pra gente!</p>
+            <form class="contact-form" aria-label="Formulário de contato">
+                    <div class="form-group">
+                        <label for="name">Nome Completo:</label>
+                        <input type="text" id="name" name="name" required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Assunto:</label>
+                        <input type="text" id="subject" name="subject" required aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensagem:</label>
+                        <textarea id="message" name="message" rows="6" required aria-required="true"></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Enviar Mensagem</button>
+                    <div id="form-feedback" aria-live="polite" aria-atomic="true"></div>
+                </form>
+        </div>
+    </section>
+</main>
+
+    
+    <footer role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-content">
+                <p>&copy; 2025 EduAcessível - Educação para Todos. Feito com ♥ por quem acredita que aprender muda tudo.</p>
+                <p>
+                    <a href="#acessibilidade-info">Acessibilidade</a> |
+                    <a href="#privacidade">Privacidade</a> |
+                    <a href="#termos">Termos de Uso</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
